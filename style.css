@@ -1,0 +1,85 @@
+.main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2px;
+  grid-template-columns: 700px;
+  grid-template-rows: 300px 150px ;
+  padding: 20px;
+  
+}
+
+.grid-item {
+  background-color: lightskyblue;
+  padding: 20px;
+  border: 1px solid red;
+  border-radius: 10px;
+}
+
+
+
+.talking-about-myself {
+  display: flex;
+  align-items: center;
+  column-gap: 50px;
+}
+
+.profile-picture {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color:lightskyblue;
+  margin-right: 20px;
+  border: 1px solid red;
+}
+
+.horizontal-container {
+  display: flex;
+  gap: 1px;
+}
+
+
+
+.hobbies {
+  flex: 1;
+  background-color: lightskyblue;
+  padding: 20px;
+  border: 1px solid red;
+  border-radius: 10px;
+}
+
+.aspiration {
+  flex: 1;
+  background-color: lightskyblue;
+  padding: 20px;
+  border: 1px solid red;
+  border-radius: 10px;
+}
+
+.hobby-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.hobby {
+  background-color: lightskyblue;
+  padding: 10px;
+  border: 1px solid red;
+  border-radius: 10px;
+}
+
+@media only screen and (max-width: 480px) {
+  .element {
+    width: 150px;
+    height: 80px;
+    font-size: 12px;
+    padding: 5px;
+  }
+}
